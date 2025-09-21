@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+id btnAdd
+id btnDelete
+id btnEdit
+id etTodo
+id rvTodos
+id tvTitle
+layout activity_main
+layout item_todo
+mipmap ic_launcher
+string app_name
